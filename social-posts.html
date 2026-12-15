@@ -70,7 +70,7 @@ body {
 /* ---- Story 1: Bold / Dark ---- */
 .s1 .bg {
   position: absolute; inset: 0;
-  background: url('assets/greggs-college-action.png') center 30% / cover no-repeat;
+  background: url('assets/greggs-college-action-web.jpg') center 30% / cover no-repeat;
   filter: brightness(0.38) saturate(0.5);
 }
 .s1 .overlay {
@@ -152,7 +152,7 @@ body {
 /* ---- Story 2: Split / Championship ---- */
 .s2 .bg {
   position: absolute; inset: 0;
-  background: url('assets/greggs-headshot-slippery-rock.jpeg') center top / cover no-repeat;
+  background: url('assets/greggs-headshot-slippery-rock-web.jpg') center top / cover no-repeat;
   filter: brightness(0.32) saturate(0.45);
 }
 .s2 .overlay {
@@ -256,7 +256,7 @@ body {
 /* ---- Story 3: Autograph / Personal ---- */
 .s3 .bg {
   position: absolute; inset: 0;
-  background: url('assets/greggs-riverhounds-academy.jpeg') center 20% / cover no-repeat;
+  background: url('assets/greggs-riverhounds-academy-web.jpg') center 20% / cover no-repeat;
   filter: brightness(0.3) saturate(0.4);
 }
 .s3 .overlay {
@@ -364,7 +364,7 @@ body {
 /* ---- Dylan Post 1: Headshot + Stats ---- */
 .d1sq .photo {
   position: absolute; inset: 0;
-  background: url('assets/greggs-headshot-slippery-rock.jpeg') center top / cover no-repeat;
+  background: url('assets/greggs-headshot-slippery-rock-web.jpg') center top / cover no-repeat;
   filter: brightness(0.3) saturate(0.4);
 }
 .d1sq .overlay {
@@ -425,7 +425,7 @@ body {
 /* ---- Dylan Post 2: Celebration / Timeline ---- */
 .d2sq .photo {
   position: absolute; inset: 0;
-  background: url('assets/greggs-north-catholic-celebration.png') center 25% / cover no-repeat;
+  background: url('assets/greggs-college-action-web.jpg') center 30% / cover no-repeat;
   filter: brightness(0.28) saturate(0.4);
 }
 .d2sq .overlay {
@@ -486,7 +486,7 @@ body {
 /* ---- Jak Post 1: Headshot + Stats ---- */
 .j1sq .photo {
   position: absolute; inset: 0;
-  background: url('assets/higginbotham-headshot.jpeg') center top / cover no-repeat;
+  background: url('assets/higginbotham-headshot-web.jpg') center top / cover no-repeat;
   filter: brightness(0.28) saturate(0.4);
 }
 .j1sq .overlay {
@@ -553,7 +553,7 @@ body {
 /* ---- Jak Post 2: England Action / Career ---- */
 .j2sq .photo {
   position: absolute; inset: 0;
-  background: url('assets/IMG_3060.JPG') center 30% / cover no-repeat;
+  background: url('assets/IMG_3060-web.jpg') center 30% / cover no-repeat;
   filter: brightness(0.28) saturate(0.4);
 }
 .j2sq .overlay {
@@ -931,6 +931,539 @@ body {
     </div>
   </div>
 
+</div>
+
+<!-- ================================================================
+     DYLAN RESUME POST — Stats / Credentials (600×600)
+================================================================ -->
+
+<style>
+.d-resume {
+  width: 600px; height: 600px;
+  position: relative; overflow: hidden; background: #0a0a0b; flex-shrink: 0;
+}
+.d-resume .dr-bg {
+  position: absolute; inset: 0;
+  background: url('assets/greggs-college-action-web.jpg') center 30% / cover no-repeat;
+  filter: brightness(0.22) saturate(0.35);
+}
+.d-resume .dr-grad {
+  position: absolute; inset: 0;
+  background: linear-gradient(120deg, rgba(10,10,11,0.98) 0%, rgba(10,10,11,0.8) 55%, rgba(10,10,11,0.15) 100%);
+}
+.d-resume .dr-bar { position: absolute; top:0; bottom:0; left:0; width:3px; background:#c9a24c; }
+.d-resume .dr-content {
+  position: absolute; inset: 0;
+  padding: 28px 28px 26px 26px;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.d-resume .dr-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.d-resume .dr-logo { height: 38px; width: 38px; border-radius: 50%; border: 1px solid rgba(201,162,76,0.4); object-fit: cover; }
+.d-resume .dr-badge {
+  font-family: 'Oswald', sans-serif;
+  font-size: 9px; letter-spacing: .18em;
+  text-transform: uppercase; color: #c9a24c;
+  border: 1px solid rgba(201,162,76,0.35);
+  padding: 4px 10px; border-radius: 2px;
+}
+.d-resume .dr-eye {
+  font-family: 'Oswald', sans-serif;
+  font-size: 9px; letter-spacing: .26em;
+  text-transform: uppercase; color: #c9a24c;
+  display: flex; align-items: center; gap: 8px;
+  margin-bottom: 4px;
+}
+.d-resume .dr-eye::before { content:''; width:16px; height:1px; background:#c9a24c; display:block; }
+.d-resume .dr-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 54px; line-height: .88; color: #f3f1ec; letter-spacing: .02em;
+}
+.d-resume .dr-name em { color: #c9a24c; font-style: normal; }
+.d-resume .dr-pos {
+  font-family: 'Oswald', sans-serif;
+  font-size: 10px; letter-spacing: .14em;
+  text-transform: uppercase; color: #9a978f; margin-top: 5px;
+}
+.d-resume .dr-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+}
+.d-resume .dr-stat {
+  border-top: 1px solid rgba(201,162,76,0.28);
+  padding-top: 8px;
+}
+.d-resume .dr-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 30px; color: #c9a24c; line-height: 1;
+}
+.d-resume .dr-lbl {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8.5px; letter-spacing: .1em;
+  text-transform: uppercase; color: #9a978f;
+  margin-top: 2px; line-height: 1.35;
+}
+.d-resume .dr-creds {
+  display: flex; flex-direction: column; gap: 6px;
+}
+.d-resume .dr-cred {
+  display: flex; align-items: flex-start; gap: 8px;
+}
+.d-resume .dr-dot {
+  width: 4px; height: 4px; background: #c9a24c;
+  border-radius: 50%; flex-shrink: 0; margin-top: 5px;
+}
+.d-resume .dr-ct {
+  font-family: 'Oswald', sans-serif;
+  font-size: 10.5px; letter-spacing: .06em;
+  text-transform: uppercase; color: #9a978f; line-height: 1.35;
+}
+.d-resume .dr-ct strong { color: #f3f1ec; font-weight: 500; }
+.d-resume .dr-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  border-top: 1px solid rgba(201,162,76,0.18); padding-top: 12px;
+}
+.d-resume .dr-handle {
+  font-family: 'Oswald', sans-serif;
+  font-size: 9px; letter-spacing: .14em;
+  text-transform: uppercase; color: #5a5a60;
+}
+.d-resume .dr-book {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 14px; letter-spacing: .12em;
+  background: #c9a24c; color: #0a0a0b;
+  padding: 8px 18px; border-radius: 2px;
+  text-decoration: none; display: inline-block;
+}
+</style>
+
+<style>
+/* ---- Dylan Resume Split Layout ---- */
+.dr2 {
+  width: 600px; height: 600px;
+  position: relative; overflow: hidden; background: #0a0a0b;
+  display: flex; flex-shrink: 0;
+}
+/* Left: photo panel */
+.dr2 .dr2-photo {
+  width: 245px; flex-shrink: 0;
+  position: relative; overflow: hidden;
+}
+.dr2 .dr2-photo img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center 20%;
+  display: block; filter: brightness(0.85) saturate(0.7);
+}
+.dr2 .dr2-photo-fade {
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent 55%, #0a0a0b 100%);
+}
+.dr2 .dr2-photo-fade-bottom {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(10,10,11,0.4) 0%, transparent 30%, transparent 70%, rgba(10,10,11,0.7) 100%);
+}
+/* Right: content panel */
+.dr2 .dr2-right {
+  flex: 1;
+  background: #0a0a0b;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 24px 22px 22px 14px;
+  position: relative;
+}
+.dr2 .dr2-right::before {
+  content: '';
+  position: absolute; top: 0; right: 0; width: 3px; height: 100%;
+  background: #c9a24c;
+}
+/* top: logo + badge */
+.dr2 .dr2-top {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.dr2 .dr2-logo {
+  height: 32px; width: 32px; border-radius: 50%;
+  border: 1px solid rgba(201,162,76,0.45); object-fit: cover;
+}
+.dr2 .dr2-badge {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8px; letter-spacing: .16em;
+  text-transform: uppercase; color: #c9a24c;
+  border: 1px solid rgba(201,162,76,0.35);
+  padding: 3px 8px; border-radius: 2px;
+}
+/* name block */
+.dr2 .dr2-name-block { margin-top: 2px; }
+.dr2 .dr2-eye {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8px; letter-spacing: .24em;
+  text-transform: uppercase; color: #c9a24c;
+  margin-bottom: 2px;
+}
+.dr2 .dr2-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px; line-height: .88; color: #f3f1ec; letter-spacing: .02em;
+}
+.dr2 .dr2-name em { color: #c9a24c; font-style: normal; }
+.dr2 .dr2-pos {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8.5px; letter-spacing: .1em;
+  text-transform: uppercase; color: #9a978f; margin-top: 4px;
+}
+/* divider */
+.dr2 .dr2-divider {
+  height: 1px; background: rgba(201,162,76,0.2); margin: 10px 0;
+}
+/* bullet list */
+.dr2 .dr2-list { display: flex; flex-direction: column; gap: 7px; flex: 1; }
+.dr2 .dr2-item { display: flex; align-items: flex-start; gap: 8px; }
+.dr2 .dr2-dot {
+  width: 4px; height: 4px; background: #c9a24c;
+  border-radius: 50%; flex-shrink: 0; margin-top: 5px;
+}
+.dr2 .dr2-txt {
+  font-family: 'Oswald', sans-serif;
+  font-size: 10px; letter-spacing: .05em;
+  text-transform: uppercase; color: #9a978f; line-height: 1.4;
+}
+.dr2 .dr2-txt strong { color: #f3f1ec; font-weight: 600; display: block; font-size: 10.5px; }
+/* contact + book */
+.dr2 .dr2-footer {
+  border-top: 1px solid rgba(201,162,76,0.18);
+  padding-top: 11px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.dr2 .dr2-contact {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8px; letter-spacing: .1em;
+  text-transform: uppercase; color: #5a5a60; line-height: 1.6;
+}
+.dr2 .dr2-book {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 13px; letter-spacing: .14em;
+  background: #c9a24c; color: #0a0a0b;
+  padding: 8px 14px; border-radius: 2px;
+  text-decoration: none; display: inline-block;
+  text-align: center;
+}
+/* gold bar on left edge */
+.dr2 .dr2-left-bar {
+  position: absolute; top: 0; left: 0; width: 3px; height: 100%;
+  background: #c9a24c; z-index: 5;
+}
+</style>
+
+<div style="display:flex; flex-direction:column; align-items:center; gap:12px; margin-top:48px;">
+  <div style="font-family:'Oswald',sans-serif; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:#5a5a60; border-bottom:1px solid #2a2a2e; padding-bottom:10px; width:600px;">Dylan Greggs — Resume Post</div>
+  <div class="dr2">
+    <div class="dr2-left-bar"></div>
+    <div class="dr2-photo">
+      <img src="assets/greggs-college-action-web.jpg" alt="Dylan Greggs">
+      <div class="dr2-photo-fade"></div>
+      <div class="dr2-photo-fade-bottom"></div>
+    </div>
+    <div class="dr2-right">
+      <div class="dr2-top">
+        <img class="dr2-logo" src="assets/gh-elite-logo.jpeg" alt="GH Elite">
+        <span class="dr2-badge">Right Back · Center Mid</span>
+      </div>
+
+      <div class="dr2-name-block">
+        <div class="dr2-eye">GH Elite Training</div>
+        <div class="dr2-name">DYLAN<br><em>GREGGS</em></div>
+        <div class="dr2-pos">Currently Playing · Slippery Rock · 5th Year</div>
+      </div>
+
+      <div class="dr2-divider"></div>
+
+      <div class="dr2-list">
+        <div class="dr2-item">
+          <div class="dr2-dot"></div>
+          <div class="dr2-txt"><strong>Riverhounds Academy</strong>ECNL · Ages 12–17</div>
+        </div>
+        <div class="dr2-item">
+          <div class="dr2-dot"></div>
+          <div class="dr2-txt"><strong>North Catholic HS · Captain</strong>2× All-WPIAL · 38G 11A Senior Year · WPIAL Final · State Semi Final</div>
+        </div>
+        <div class="dr2-item">
+          <div class="dr2-dot"></div>
+          <div class="dr2-txt"><strong>Mercyhurst University</strong>PSAC Champion (D2) · NEC Champion (D1)</div>
+        </div>
+        <div class="dr2-item">
+          <div class="dr2-dot"></div>
+          <div class="dr2-txt"><strong>Erie Commodores · NPSL</strong>2-Year Starter</div>
+        </div>
+        <div class="dr2-item">
+          <div class="dr2-dot"></div>
+          <div class="dr2-txt"><strong>Slippery Rock University</strong>Started 14 of 17 games · Appeared in all 17</div>
+        </div>
+      </div>
+
+      <div class="dr2-footer">
+        <div class="dr2-contact">
+          @ghelitetraining · ghelitefooty@gmail.com<br>(724) 920-4743 · Pittsburgh / Western PA
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================
+     JAK RESUME SPLIT LAYOUT (600×600)
+================================================================ -->
+
+<style>
+.jr2 {
+  width: 600px; height: 600px;
+  position: relative; overflow: hidden; background: #0a0a0b;
+  display: flex; flex-shrink: 0;
+}
+.jr2 .jr2-photo {
+  width: 245px; flex-shrink: 0;
+  position: relative; overflow: hidden;
+}
+.jr2 .jr2-photo img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center 20%;
+  display: block; filter: brightness(0.85) saturate(0.7);
+}
+.jr2 .jr2-photo-fade {
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent 55%, #0a0a0b 100%);
+}
+.jr2 .jr2-photo-fade-bottom {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(10,10,11,0.4) 0%, transparent 30%, transparent 70%, rgba(10,10,11,0.7) 100%);
+}
+.jr2 .jr2-right {
+  flex: 1;
+  background: #0a0a0b;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 24px 22px 22px 14px;
+  position: relative;
+}
+.jr2 .jr2-right::before {
+  content: '';
+  position: absolute; top: 0; right: 0; width: 3px; height: 100%;
+  background: #c9a24c;
+}
+.jr2 .jr2-top {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.jr2 .jr2-logo {
+  height: 32px; width: 32px; border-radius: 50%;
+  border: 1px solid rgba(201,162,76,0.45); object-fit: cover;
+}
+.jr2 .jr2-badge {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8px; letter-spacing: .16em;
+  text-transform: uppercase; color: #c9a24c;
+  border: 1px solid rgba(201,162,76,0.35);
+  padding: 3px 8px; border-radius: 2px;
+}
+.jr2 .jr2-name-block { margin-top: 2px; }
+.jr2 .jr2-eye {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8px; letter-spacing: .24em;
+  text-transform: uppercase; color: #c9a24c;
+  margin-bottom: 2px;
+}
+.jr2 .jr2-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 34px; line-height: .88; color: #f3f1ec; letter-spacing: .02em;
+}
+.jr2 .jr2-name em { color: #c9a24c; font-style: normal; }
+.jr2 .jr2-pos {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8.5px; letter-spacing: .1em;
+  text-transform: uppercase; color: #9a978f; margin-top: 4px;
+}
+.jr2 .jr2-divider {
+  height: 1px; background: rgba(201,162,76,0.2); margin: 10px 0;
+}
+.jr2 .jr2-list { display: flex; flex-direction: column; gap: 7px; flex: 1; }
+.jr2 .jr2-item { display: flex; align-items: flex-start; gap: 8px; }
+.jr2 .jr2-dot {
+  width: 4px; height: 4px; background: #c9a24c;
+  border-radius: 50%; flex-shrink: 0; margin-top: 5px;
+}
+.jr2 .jr2-txt {
+  font-family: 'Oswald', sans-serif;
+  font-size: 10px; letter-spacing: .05em;
+  text-transform: uppercase; color: #9a978f; line-height: 1.4;
+}
+.jr2 .jr2-txt strong { color: #f3f1ec; font-weight: 600; display: block; font-size: 10.5px; }
+.jr2 .jr2-footer {
+  border-top: 1px solid rgba(201,162,76,0.18);
+  padding-top: 11px;
+}
+.jr2 .jr2-contact {
+  font-family: 'Oswald', sans-serif;
+  font-size: 8px; letter-spacing: .1em;
+  text-transform: uppercase; color: #5a5a60; line-height: 1.6;
+}
+.jr2 .jr2-left-bar {
+  position: absolute; top: 0; left: 0; width: 3px; height: 100%;
+  background: #c9a24c; z-index: 5;
+}
+</style>
+
+<div style="display:flex; flex-direction:column; align-items:center; gap:12px; margin-top:48px;">
+  <div style="font-family:'Oswald',sans-serif; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:#5a5a60; border-bottom:1px solid #2a2a2e; padding-bottom:10px; width:600px;">Jak Higginbotham — Resume Post</div>
+  <div class="jr2">
+    <div class="jr2-left-bar"></div>
+    <div class="jr2-photo">
+      <img src="assets/930D5022-E48E-46AC-96CA-D6AD8592A888-web.jpg" alt="Jak Higginbotham">
+      <div class="jr2-photo-fade"></div>
+      <div class="jr2-photo-fade-bottom"></div>
+    </div>
+    <div class="jr2-right">
+      <div class="jr2-top">
+        <img class="jr2-logo" src="assets/gh-elite-logo.jpeg" alt="GH Elite">
+        <span class="jr2-badge">Center Back</span>
+      </div>
+
+      <div class="jr2-name-block">
+        <div class="jr2-eye">GH Elite Training</div>
+        <div class="jr2-name">JAK<br><em>HIGGINBOTHAM</em></div>
+        <div class="jr2-pos">Mercyhurst University · NCAA D1</div>
+      </div>
+
+      <div class="jr2-divider"></div>
+
+      <div class="jr2-list">
+        <div class="jr2-item">
+          <div class="jr2-dot"></div>
+          <div class="jr2-txt"><strong>Sunderland AFC · Crewe Alexandra</strong>Professional Academy · England</div>
+        </div>
+        <div class="jr2-item">
+          <div class="jr2-dot"></div>
+          <div class="jr2-txt"><strong>Philadelphia Union</strong>Academy · Development Pathway</div>
+        </div>
+        <div class="jr2-item">
+          <div class="jr2-dot"></div>
+          <div class="jr2-txt"><strong>University of Akron</strong>MAC Champion · NCAA D1</div>
+        </div>
+        <div class="jr2-item">
+          <div class="jr2-dot"></div>
+          <div class="jr2-txt"><strong>Mercyhurst University</strong>NEC Conference Champion · NCAA D1</div>
+        </div>
+        <div class="jr2-item">
+          <div class="jr2-dot"></div>
+          <div class="jr2-txt"><strong>Cleveland Force SC · USL League Two</strong>Captain · 11 Starts in First 12 Matches</div>
+        </div>
+      </div>
+
+      <div class="jr2-footer">
+        <div class="jr2-contact">
+          @ghelitetraining · ghelitefooty@gmail.com<br>(724) 920-4743 · Pittsburgh / Western PA
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================
+     BOOKING CTA POST — Dylan Action (600×600)
+================================================================ -->
+
+<style>
+.booking-post {
+  width: 600px; height: 600px;
+  position: relative; overflow: hidden; background: #0a0a0b; flex-shrink: 0;
+}
+.booking-post .bp-bg {
+  position: absolute; inset: 0;
+  background: url('assets/greggs-erie-commodores-autograph-web.jpg') center 30% / cover no-repeat;
+  filter: brightness(0.28) saturate(0.4);
+}
+.booking-post .bp-layer1 {
+  position: absolute; inset: 0;
+  background: linear-gradient(100deg, rgba(10,10,11,0.97) 0%, rgba(10,10,11,0.75) 52%, rgba(10,10,11,0.1) 100%);
+}
+.booking-post .bp-layer2 {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(10,10,11,0.92) 100%);
+}
+.booking-post .bp-bar { position: absolute; top:0; bottom:0; left:0; width:3px; background:#c9a24c; }
+.booking-post .bp-top { position: absolute; top:28px; left:22px; display:flex; align-items:center; gap:10px; }
+.booking-post .bp-top img { height:36px; width:36px; border-radius:50%; border:1px solid rgba(201,162,76,0.5); object-fit:cover; }
+.booking-post .bp-brand { font-family:'Bebas Neue',sans-serif; font-size:16px; letter-spacing:.12em; color:#f3f1ec; }
+.booking-post .bp-brand em { color:#c9a24c; font-style:normal; }
+.booking-post .bp-eye {
+  position:absolute; top:92px; left:22px;
+  font-family:'Oswald',sans-serif; font-size:9px; letter-spacing:.28em;
+  text-transform:uppercase; color:#c9a24c; display:flex; align-items:center; gap:8px;
+}
+.booking-post .bp-eye::before { content:''; width:18px; height:1px; background:#c9a24c; display:block; }
+.booking-post .bp-headline {
+  position:absolute; top:114px; left:22px; right:190px;
+  font-family:'Bebas Neue',sans-serif; font-size:70px; line-height:.9; color:#f3f1ec;
+}
+.booking-post .bp-headline em { color:#c9a24c; font-style:normal; }
+.booking-post .bp-sub {
+  position:absolute; top:284px; left:22px; right:190px;
+  font-family:'Oswald',sans-serif; font-size:10.5px; letter-spacing:.1em;
+  text-transform:uppercase; color:#9a978f; line-height:1.5;
+}
+.booking-post .bp-creds { position:absolute; top:342px; left:22px; display:flex; flex-direction:column; gap:9px; }
+.booking-post .bp-cred { display:flex; align-items:center; gap:8px; }
+.booking-post .bp-dot { width:5px; height:5px; background:#c9a24c; border-radius:50%; flex-shrink:0; }
+.booking-post .bp-ct {
+  font-family:'Oswald',sans-serif; font-size:11px; letter-spacing:.06em;
+  text-transform:uppercase; color:#f3f1ec; font-weight:500;
+}
+.booking-post .bp-ct span { color:#9a978f; font-weight:400; }
+.booking-post .bp-watermark {
+  position:absolute; bottom:108px; right:18px;
+  font-family:'Bebas Neue',sans-serif; font-size:44px; line-height:.88;
+  letter-spacing:.04em; color:rgba(243,241,236,0.07); text-align:right;
+}
+.booking-post .bp-cta {
+  position:absolute; bottom:28px; left:22px; right:22px;
+  display:flex; align-items:center; justify-content:space-between;
+  border-top:1px solid rgba(201,162,76,0.25); padding-top:18px;
+}
+.booking-post .bp-btn {
+  font-family:'Bebas Neue',sans-serif; font-size:16px; letter-spacing:.14em;
+  background:#c9a24c; color:#0a0a0b; padding:12px 22px; border-radius:2px;
+  display:inline-block; text-decoration:none;
+}
+.booking-post .bp-contact {
+  font-family:'Oswald',sans-serif; font-size:9px; letter-spacing:.12em;
+  text-transform:uppercase; color:#5a5a60; text-align:right; line-height:1.7;
+}
+.booking-post .bp-contact strong { color:#9a978f; display:block; }
+</style>
+
+<div style="display:flex; flex-direction:column; align-items:center; gap:12px; margin-top:48px; margin-bottom:64px;">
+  <div style="font-family:'Oswald',sans-serif; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:#5a5a60; border-bottom:1px solid #2a2a2e; padding-bottom:10px; width:600px;">Booking CTA Post — Dylan Action</div>
+  <div class="booking-post">
+    <div class="bp-bg"></div>
+    <div class="bp-layer1"></div>
+    <div class="bp-layer2"></div>
+    <div class="bp-bar"></div>
+    <div class="bp-top">
+      <img src="assets/gh-elite-logo.jpeg" alt="GH Elite">
+      <span class="bp-brand">GH <em>ELITE</em> TRAINING</span>
+    </div>
+    <div class="bp-eye">Private · Position-Specific · Pittsburgh PA</div>
+    <div class="bp-headline">TRAIN<br>LIKE IT<br><em>MATTERS.</em></div>
+    <div class="bp-sub">Coached by active college &amp; semi-pro players<br>who've done it at the next level.</div>
+    <div class="bp-creds">
+      <div class="bp-cred"><div class="bp-dot"></div><div class="bp-ct">Riverhounds Academy <span>· ECNL</span></div></div>
+      <div class="bp-cred"><div class="bp-dot"></div><div class="bp-ct">PSAC Champion <span>· NCAA D2</span></div></div>
+      <div class="bp-cred"><div class="bp-dot"></div><div class="bp-ct">NEC Champion <span>· NCAA D1</span></div></div>
+      <div class="bp-cred"><div class="bp-dot"></div><div class="bp-ct">2× All-WPIAL <span>· North Catholic HS</span></div></div>
+      <div class="bp-cred"><div class="bp-dot"></div><div class="bp-ct">NPSL Starter <span>· Erie Commodores · 2 Years</span></div></div>
+      <div class="bp-cred"><div class="bp-dot"></div><div class="bp-ct">Slippery Rock University <span>· Current</span></div></div>
+    </div>
+    <div class="bp-watermark">DYLAN<br>GREGGS</div>
+    <div class="bp-cta">
+      <a class="bp-btn" href="https://calendar.app.google/3c8K9gwPPUSbHGCK7" target="_blank">Book Your Session</a>
+      <div class="bp-contact">
+        <strong>Link in bio</strong>
+        ghelitefooty@gmail.com<br>
+        (724) 920-4743
+      </div>
+    </div>
+  </div>
 </div>
 
 </body>
